@@ -1,136 +1,516 @@
-<section id="codigo-etica" class="codigo-etica">
-  <div class="codigo-container">
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <span class="codigo-etiqueta">
-      UTEQ | MECÁNICA AUTOMOTRIZ
-    </span>
+<title>Código de Ética | UTEQ</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --navy: #14243e;
+    --blue: #2455a4;
+    --cyan: #39bfd0;
+    --light: #f3f6fb;
+    --text: #34445b;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: var(--light);
+    color: var(--text);
+}
+
+/* ENCABEZADO */
+
+header {
+    background: var(--navy);
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.logo {
+    font-size: 21px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: var(--cyan);
+}
+
+header nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+header nav a:hover {
+    color: var(--cyan);
+}
+
+/* PORTADA */
+
+.hero {
+    min-height: 350px;
+    background: linear-gradient(120deg, #14243e, #2455a4);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.hero-label {
+    display: inline-block;
+    border: 1px solid var(--cyan);
+    color: var(--cyan);
+    padding: 9px 18px;
+    border-radius: 30px;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 22px;
+}
+
+.hero h1 {
+    font-size: clamp(36px, 7vw, 58px);
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: var(--cyan);
+}
+
+.hero p {
+    line-height: 1.8;
+    color: #dce7f5;
+}
+
+/* CONTENIDO */
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 65px 20px;
+}
+
+.section-label {
+    color: var(--blue);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+h2 {
+    color: var(--navy);
+    font-size: 34px;
+    margin-bottom: 18px;
+}
+
+.description {
+    max-width: 800px;
+    line-height: 1.8;
+    color: #64748b;
+    margin-bottom: 30px;
+}
+
+/* INFORMACIÓN */
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-bottom: 45px;
+}
+
+.info-card {
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: 0 5px 20px #00000008;
+}
+
+.info-card .icon {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.info-card h3 {
+    color: var(--navy);
+    margin-bottom: 9px;
+}
+
+.info-card p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #64748b;
+}
+
+/* PRESENTACIÓN PDF */
+
+.presentation {
+    background: white;
+    border-radius: 18px;
+    padding: 25px;
+    box-shadow: 0 8px 30px #0000000d;
+}
+
+.presentation-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.presentation-header h3 {
+    color: var(--navy);
+    font-size: 21px;
+}
+
+.pdf-viewer {
+    width: 100%;
+    height: 650px;
+    border: 1px solid #dce3ec;
+    border-radius: 10px;
+    background: #edf2f7;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 22px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 22px;
+    border-radius: 9px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    transition: .2s;
+}
+
+.btn-primary {
+    background: var(--blue);
+    color: white;
+}
+
+.btn-primary:hover {
+    background: var(--cyan);
+    color: var(--navy);
+}
+
+.btn-secondary {
+    background: #eaf0fa;
+    color: var(--blue);
+}
+
+.btn-secondary:hover {
+    background: #dbeafe;
+}
+
+/* INTEGRANTES */
+
+.team {
+    margin-top: 40px;
+    padding: 25px;
+    background: #eaf2fc;
+    border-radius: 14px;
+    text-align: center;
+}
+
+.team h3 {
+    color: var(--navy);
+    margin-bottom: 14px;
+}
+
+.team p {
+    line-height: 2;
+    color: #52647c;
+}
+
+/* FRASE FINAL */
+
+.quote {
+    margin-top: 30px;
+    padding: 25px;
+    background: var(--navy);
+    color: white;
+    text-align: center;
+    border-radius: 14px;
+    line-height: 1.7;
+}
+
+.quote strong {
+    color: var(--cyan);
+}
+
+/* PIE */
+
+footer {
+    background: var(--navy);
+    color: #b8c6d9;
+    text-align: center;
+    padding: 25px 15px;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+footer span {
+    color: var(--cyan);
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 700px) {
+
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    header nav a {
+        margin: 0 8px;
+    }
+
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .pdf-viewer {
+        height: 480px;
+    }
+
+    .container {
+        padding: 45px 15px;
+    }
+
+    h2 {
+        font-size: 28px;
+    }
+
+    .presentation {
+        padding: 15px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- ENCABEZADO -->
+
+<header>
+    <div class="logo">
+        UTEQ <span>| CÓDIGO DE ÉTICA</span>
+    </div>
+
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#codigo-etica">Código de ética</a>
+        <a href="#equipo">Equipo</a>
+    </nav>
+</header>
+
+<!-- PORTADA -->
+
+<section class="hero" id="inicio">
+
+    <div class="hero-content">
+
+        <div class="hero-label">
+            UNIVERSIDAD TECNOLÓGICA DE QUERÉTARO
+        </div>
+
+        <h1>CÓDIGO DE <span>ÉTICA</span></h1>
+
+        <p>
+            Principios y valores que guían nuestro comportamiento
+            como estudiantes de Ingeniería Mecánica Automotriz,
+            tanto en el entorno digital como en el presencial.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- CONTENIDO PRINCIPAL -->
+
+<main class="container" id="codigo-etica">
+
+    <div class="section-label">
+        NUESTRO COMPROMISO UNIVERSITARIO
+    </div>
 
     <h2>Código de ética</h2>
 
-    <p class="codigo-descripcion">
-      Nuestro código de ética reúne 10 principios que
-      representan los valores que debemos seguir como
-      estudiantes, tanto dentro de la universidad como
-      en los espacios digitales.
+    <p class="description">
+        Como estudiantes de Ingeniería Mecánica Automotriz de la UTEQ,
+        consideramos importante actuar con respeto, honestidad y
+        responsabilidad. Nuestro código busca fomentar una convivencia
+        sana y promover el uso correcto de la tecnología dentro y fuera
+        de la universidad.
     </p>
 
-    <div class="presentacion-info">
-      <h3>📋 Nuestra presentación</h3>
-      <p>
-        Conoce nuestros principios, ejemplos y propuestas
-        para fomentar una comunidad universitaria basada
-        en el respeto, la honestidad y la responsabilidad.
-      </p>
+    <!-- VALORES -->
+
+    <div class="info-grid">
+
+        <div class="info-card">
+            <div class="icon">🤝</div>
+            <h3>Respeto</h3>
+            <p>
+                Tratar a todas las personas con dignidad
+                y escuchar sus opiniones.
+            </p>
+        </div>
+
+        <div class="info-card">
+            <div class="icon">🔒</div>
+            <h3>Confidencialidad</h3>
+            <p>
+                Proteger los datos personales y respetar
+                la privacidad de los demás.
+            </p>
+        </div>
+
+        <div class="info-card">
+            <div class="icon">⚖️</div>
+            <h3>Responsabilidad</h3>
+            <p>
+                Cumplir nuestras obligaciones y aceptar
+                las consecuencias de nuestros actos.
+            </p>
+        </div>
+
     </div>
 
-    <div class="pdf-contenedor">
-      <iframe
-        src="codigo-etica.pdf"
-        title="Presentación Código de Ética"
-        width="100%"
-        height="600">
-      </iframe>
+    <!-- PRESENTACIÓN -->
+
+    <div class="presentation">
+
+        <div class="presentation-header">
+            <h3>📋 Nuestra presentación</h3>
+        </div>
+
+        <p class="description">
+            Aquí puedes consultar nuestras cinco diapositivas,
+            donde presentamos la introducción, los diez principios
+            éticos y las estrategias para difundirlos dentro
+            de la comunidad universitaria.
+        </p>
+
+        <!-- VISUALIZADOR DEL PDF -->
+
+        <iframe
+            class="pdf-viewer"
+            src="codigo-etica.pdf"
+            title="Presentación Código de Ética">
+        </iframe>
+
+        <!-- BOTONES -->
+
+        <div class="buttons">
+
+            <a
+                href="codigo-etica.pdf"
+                target="_blank"
+                class="btn btn-primary">
+                📄 Abrir presentación
+            </a>
+
+            <a
+                href="codigo-etica.pdf"
+                download
+                class="btn btn-secondary">
+                ⬇ Descargar PDF
+            </a>
+
+        </div>
+
     </div>
 
-    <a href="codigo-etica.pdf"
-       target="_blank"
-       class="boton-pdf">
-       📄 Abrir presentación completa
-    </a>
+    <!-- EQUIPO -->
 
-    <p class="integrantes">
-      <strong>Integrantes:</strong><br>
-      Angel Jesús Hernández Luna<br>
-      Mario Martínez García<br>
-      Alexis Rivera Sierra
+    <div class="team" id="equipo">
+
+        <h3>Integrantes del equipo</h3>
+
+        <p>
+            Angel Jesús Hernández Luna<br>
+            Mario Martínez García<br>
+            Alexis Rivera Sierra
+        </p>
+
+        <p style="margin-top:12px">
+            <strong>Materia:</strong>
+            Comunicación y habilidades digitales
+        </p>
+
+        <p>
+            <strong>Programa:</strong>
+            Ingeniería Mecánica Automotriz
+        </p>
+
+    </div>
+
+    <!-- FRASE -->
+
+    <div class="quote">
+
+        "Ser un buen estudiante no solo significa aprender,
+        también significa actuar correctamente dentro y fuera
+        de la universidad."
+
+        <br><br>
+
+        <strong>La ética comienza con nuestras acciones.</strong>
+
+    </div>
+
+</main>
+
+<!-- PIE DE PÁGINA -->
+
+<footer>
+
+    <p>
+        Universidad Tecnológica de Querétaro
     </p>
 
-  </div>
-</section>
+    <p>
+        Proyecto académico | <span>Código de Ética</span>
+    </p>
 
-<style>
-.codigo-etica {
-  padding: 65px 20px;
-  background: #f1f5f9;
-  font-family: Arial, sans-serif;
-  text-align: center;
-  color: #172554;
-}
+    <p>
+        Ingeniería Mecánica Automotriz
+    </p>
 
-.codigo-container {
-  max-width: 950px;
-  margin: auto;
-}
+</footer>
 
-.codigo-etiqueta {
-  background: #dbeafe;
-  color: #1d4ed8;
-  padding: 9px 16px;
-  border-radius: 20px;
-  font-size: 13px;
-  font-weight: bold;
-}
-
-.codigo-etica h2 {
-  font-size: 36px;
-  margin: 25px 0 15px;
-}
-
-.codigo-descripcion {
-  max-width: 700px;
-  margin: auto;
-  color: #475569;
-  line-height: 1.7;
-}
-
-.presentacion-info {
-  background: white;
-  margin: 30px 0 20px;
-  padding: 22px;
-  border-radius: 14px;
-}
-
-.presentacion-info h3 {
-  margin-bottom: 12px;
-}
-
-.presentacion-info p {
-  color: #64748b;
-  line-height: 1.6;
-}
-
-.pdf-contenedor {
-  background: white;
-  padding: 10px;
-  border-radius: 15px;
-  box-shadow: 0 8px 25px #00000012;
-}
-
-.pdf-contenedor iframe {
-  display: block;
-  border: none;
-  border-radius: 10px;
-}
-
-.boton-pdf {
-  display: inline-block;
-  margin: 22px 0;
-  padding: 14px 25px;
-  background: #1e40af;
-  color: white;
-  text-decoration: none;
-  border-radius: 9px;
-  font-weight: bold;
-}
-
-.boton-pdf:hover {
-  background: #0891b2;
-}
-
-.integrantes {
-  margin-top: 20px;
-  line-height: 1.9;
-  color: #64748b;
-  font-size: 14px;
-}
-</style>
+</body>
+</html>
